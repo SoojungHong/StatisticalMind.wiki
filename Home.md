@@ -19,4 +19,7 @@ http://www.chioka.in/differences-between-the-l1-norm-and-the-l2-norm-least-absol
 http://www-ist.massey.ac.nz/dstirlin/CAST/CAST/Hmultiplicative/multiplicative1.html
 
 
-
+------------------------------------
+4. Time Series Forecasting : Understanding Trend and Seasonality
+------------------------------------
+http://www.simafore.com/blog/bid/205420/Time-series-forecasting-understanding-trend-and-seasonality
