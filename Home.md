@@ -23,3 +23,8 @@ http://www-ist.massey.ac.nz/dstirlin/CAST/CAST/Hmultiplicative/multiplicative1.h
 4. Time Series Forecasting : Understanding Trend and Seasonality
 ------------------------------------
 http://www.simafore.com/blog/bid/205420/Time-series-forecasting-understanding-trend-and-seasonality
+
+-------------------
+5. R Reference 
+-------------------
+http://www.statmethods.net/management/aggregate.html
