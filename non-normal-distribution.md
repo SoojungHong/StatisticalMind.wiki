@@ -33,3 +33,5 @@ Many data sets naturally fit a non normal model. For example, the number of acci
 **Dealing with Non Normal Distributions**
 
 You have several options for handling your non normal data. Several tests, including the one sample Z test, T test and ANOVA assume normality. You may still be able to run these tests if your sample size is large enough (usually over 20 items). You can also choose to transform the data with a function, forcing it to fit a normal model. However, if you have a very small sample, a sample that is skewed or one that naturally fits another distribution type, you may want to run a non parametric test. A non parametric test is one that doesn’t assume the data fits a specific distribution type. Non parametric tests include the Wilcoxon signed rank test, the Mann-Whitney U Test and the Kruskal-Wallis test. 
+
+reference : http://www.statisticshowto.com/probability-and-statistics/non-normal-distributions/
