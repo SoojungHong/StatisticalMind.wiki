@@ -7,16 +7,16 @@ First of all, what is normal distribution? A normal distribution, sometimes call
 ![](http://www.statisticshowto.com/wp-content/uploads/2010/09/800px-Beta_distribution_pdf.png)
 
 Following distributions are non normal distributions. 
-* Beta Distribution.
-*     Exponential Distribution.
-*     Gamma Distribution.
-*     Inverse Gamma Distribution.
-*     Log Normal Distribution.
-*     Logistic Distribution.
-*     Maxwell-Boltzmann Distribution.
-*     Poisson Distribution.
-*     Skewed Distribution.
-*     Symmetric Distribution.
-*     Uniform Distribution.
-*     Unimodal Distribution.
-*     Weibull Distribution.
+* Beta Distribution
+* Exponential Distribution
+* Gamma Distribution
+* Inverse Gamma Distribution
+* Log Normal Distribution
+* Logistic Distribution
+* Maxwell-Boltzmann Distribution
+* Poisson Distribution
+* Skewed Distribution
+* Symmetric Distribution
+* Uniform Distribution
+* Unimodal Distribution
+* Weibull Distribution
