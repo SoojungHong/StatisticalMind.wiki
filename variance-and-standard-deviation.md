@@ -6,3 +6,8 @@ In statistics, the standard deviation (SD, also represented by the Greek letter 
 **How to calculate standard deviation**
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/00eb0cde84f0a838a2de6db9f382866427aeb3bf)
+
+**Variance**
+
+In probability theory and statistics, variance is the expectation of the squared deviation of a random variable from its mean. Informally, it measures how far a set of (random) numbers are spread out from their average value.
+The variance is the square of the standard deviation, the second central moment of a distribution, and the covariance of the random variable with itself.
