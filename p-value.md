@@ -5,6 +5,8 @@ The following figure shows the locations of a test statistic and their correspon
 
 ![](http://d2r5da613aq50s.cloudfront.net/wp-content/uploads/362521.image0.jpg)
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/P-value_in_statistical_significance_testing.svg/400px-P-value_in_statistical_significance_testing.svg.png)
+
 The p-value is a number between 0 and 1 and interpreted in the following way:
 * A small p-value (typically ≤ 0.05) indicates strong evidence against the null hypothesis, so you reject the null hypothesis.
 
