@@ -6,6 +6,14 @@ A p value is used in hypothesis testing to help you support or reject the null h
 ![](http://www.statisticshowto.com/wp-content/uploads/2014/01/p-value1.jpg)
 
 
+### P-value and Alpha value 
+
+Alpha levels are controlled by the researcher and are related to confidence levels.
+
+    A small p (≤ 0.05), reject the null hypothesis. This is strong evidence that the null hypothesis is invalid.
+    A large p (> 0.05) means the alternate hypothesis is weak, so you do not reject the null. 
+
+
 ### Explain in detail 
 
 When you test a hypothesis about a population, you can use your test statistic to decide whether to reject the null hypothesis, H0. You make this decision by coming up with a number, called a p-value. 
