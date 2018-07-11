@@ -13,13 +13,21 @@ These two transformations are called linear transformations because the original
 ### Box-Cox transformation
 
 Table 1: Common Box-Cox Transformations
+
 l	Y’
+
 -2	Y-2 = 1/Y2
+
 -1	Y-1 = 1/Y1
+
 -0.5	Y-0.5 = 1/(Sqrt(Y))
+
 0	log(Y)
+
 0.5	Y0.5 = Sqrt(Y)
+
 1	Y1 = Y
+
 2	Y2
 
 
