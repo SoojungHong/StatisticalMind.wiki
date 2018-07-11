@@ -41,6 +41,9 @@ Figure 2 shows non-normally distributed cycle time data. Using the Box-Cox power
 ![](https://www.isixsigma.com/wp-content/uploads/2010/02/Data-Transformed-Using-Lambda-1.gif)
 
 
+### Does Box-Cox Power Transformation work?
+
+The Box-Cox power transformation is not a guarantee for normality. This is because it actually does not really check for normality; the method checks for the smallest standard deviation. The assumption is that among all transformations with Lambda values between -5 and +5, transformed data has the highest likelihood – but not a guarantee – to be normally distributed when standard deviation is the smallest. Therefore, it is absolutely necessary to always check the transformed data for normality using a probability plot.
 
 
 ### Reference : 
