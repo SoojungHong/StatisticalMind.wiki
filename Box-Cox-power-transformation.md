@@ -32,6 +32,16 @@ l	--    Y’
 
 
 
+Figure 2 shows non-normally distributed cycle time data. Using the Box-Cox power transformation in a statistical analysis software program provides an output that indicates the best Lambda values
+
+![](https://www.isixsigma.com/wp-content/uploads/2010/02/Example-of-Non-normally-Distributed-Cycle-Time-Data.gif)
+
+![](https://www.isixsigma.com/wp-content/uploads/2010/02/Example-Box-Cox-Plot-of-Data.gif)
+
+![](https://www.isixsigma.com/wp-content/uploads/2010/02/Data-Transformed-Using-Lambda-1.gif)
+
+
+
 
 ### Reference : 
 
