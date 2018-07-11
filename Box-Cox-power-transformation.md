@@ -49,7 +49,21 @@ Additionally, the Box-Cox Power transformation only works if all the data is pos
 
 Y’ = (Y+C)^l
 
+
+### Python example
+
+This example demonstrates the use of the Box-Cox transform through _preprocessing.PowerTransformer_ to map data from various distributions to a normal distribution.
+
+Box-Cox is useful as a transformation in modeling problems where homoscedasticity and normality are desired. Below are examples of Box-Cox applied to six different probability distributions: Lognormal, Chi-squared, Weibull, Gaussian, Uniform, and Bimodal.
+
+![](http://scikit-learn.org/dev/_images/sphx_glr_plot_power_transformer_001.png)
+ 
+
+
 ### Reference : 
 
 https://www.isixsigma.com/tools-templates/normality/making-data-normal-using-box-cox-power-transformation/
+
+http://scikit-learn.org/dev/auto_examples/preprocessing/plot_power_transformer.html
+
 
