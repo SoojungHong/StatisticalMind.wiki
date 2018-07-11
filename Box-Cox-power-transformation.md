@@ -1,0 +1,31 @@
+### Making data normal using Box-Cox power transformation
+
+Data transformation, and particularly the Box-Cox power transformation, is one of these remedial actions that may help to make data normal. 
+
+**What are transformation?**
+
+Transforming data means performing the same mathematical operation on each piece of original data. Some transformation examples from daily life are currency exchange rates (e.g., U.S. dollar into Euros) and converting degree Celsius into degree Fahrenheit.
+
+![](https://www.isixsigma.com/wp-content/uploads/2010/02/Linear-Transformation-of-Degrees-Celsius-to-Degrees-Fahrenheit.gif)
+
+These two transformations are called linear transformations because the original data is simply multiplied or divided by a specific coefficient or a constant is subtracted or added. But these linear transformations do not change the shape of the data distribution and, therefore, do not help to make data look more normal.
+
+### Box-Cox transformation
+
+Table 1: Common Box-Cox Transformations
+l	Y’
+-2	Y-2 = 1/Y2
+-1	Y-1 = 1/Y1
+-0.5	Y-0.5 = 1/(Sqrt(Y))
+0	log(Y)
+0.5	Y0.5 = Sqrt(Y)
+1	Y1 = Y
+2	Y2
+
+
+
+
+### Reference : 
+
+https://www.isixsigma.com/tools-templates/normality/making-data-normal-using-box-cox-power-transformation/
+
