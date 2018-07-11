@@ -14,6 +14,35 @@ Two large branches of statistical methods are used to aid in understanding data;
 * Summary Statistics. Methods used to summarize the distribution and relationships between variables using statistical quantities.
 * Data Visualization. Methods used to summarize the distribution and relationships between variables using visualizations such as charts, plots, and graphs.
 
+### 3. Data Cleaning
+
+Although the data is digital, it may be subjected to processes that can damage the fidelity of the data, and in turn any downstream processes or models that make use of the data.
+
+Some examples include:
+
+* Data corruption
+* Data errors
+* Data loss
+
+Statistical methods are used for data cleaning; for example:
+
+* Outlier detection. Methods for identifying observations that are far from the expected value in a distribution.
+* Imputation. Methods for repairing or filling in corrupt or missing values in observations.
+
+### 4. Data Selection
+
+Not all observations or all variables may be relevant when modeling.
+
+The process of reducing the scope of data to those elements that are most useful for making predictions is called data selection.
+
+Two types of statistical methods that are used for data selection include:
+
+* Data Sample. Methods to systematically create smaller representative samples from larger datasets.
+* Feature Selection. Methods to automatically identify those variables that are most relevant to the outcome variable.
+
+
+
+
 
 
 
