@@ -3,6 +3,9 @@
 A p value is used in hypothesis testing to help you support or reject the null hypothesis. The p value is the evidence against a null hypothesis. The smaller the p-value, the strong the evidence that you should reject the null hypothesis.
 
 
+![](http://www.statisticshowto.com/wp-content/uploads/2014/01/p-value1.jpg)
+
+
 ### Explain in detail 
 
 When you test a hypothesis about a population, you can use your test statistic to decide whether to reject the null hypothesis, H0. You make this decision by coming up with a number, called a p-value. 
