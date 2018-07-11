@@ -16,3 +16,13 @@ The best part is…
 
 By optimizing the likelihood, EM generates an awesome model that assigns class labels to data points — sounds like clustering to me!
 
+### EM algorithm steps 
+
+EM begins by making a guess at the model parameters.
+
+Then it follows an iterative 3-step process:
+
+    E-step: Based on the model parameters, it calculates the probabilities for assignments of each data point to a cluster.
+    M-step: Update the model parameters based on the cluster assignments from the E-step.
+    Repeat until the model parameters and cluster assignments stabilize (a.k.a. convergence).
+
