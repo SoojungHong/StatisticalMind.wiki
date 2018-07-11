@@ -49,7 +49,10 @@ There are many data types that follow a non-normal distribution by nature. Examp
 
 Comparison of Statistical Analysis Tools for Normally and Non-Normally Distributed Data
 
-Tools for Normally Distributed Data ++++ Equivalent Tools for Non-Normally Distributed Data +++ Distribution Required
+Tools for Normally Distributed data ++++ Equivalent Tools for Non-Normally Distributed Data +++ Distribution Required
+T-test	(normal dist) Mann-Whitney test; Mood’s median test; Kruskal-Wallis test (non-normal dist)	Any
+ANOVA (normal dist)	Mood’s median test; Kruskal-Wallis test (non-normal dist)	Any
+Paired t-test (normal dist)	One-sample sign test (non-normal)	Any
 
 Some statistical tools do not require normally distributed data. To help practitioners understand when and how these tools can be used, the table below shows a comparison of tools that do not require normal distribution with their normal-distribution equivalents.
 
