@@ -26,3 +26,8 @@ For more information on the choice of 0.05 for a significance level
 
 In a Two-Way ANOVA, there are two variables to consider. The question is whether our variable in question (tooth length len) is related to the two other variables supp and dose by the equation:
 len=supp+dose+supp×dose
+
+
+### Python code example 
+
+http://benalexkeen.com/comparative-statistics-in-python-using-scipy/
