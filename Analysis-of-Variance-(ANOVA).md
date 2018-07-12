@@ -31,3 +31,38 @@ len=supp+dose+supp×dose
 ### Python code example 
 
 http://benalexkeen.com/comparative-statistics-in-python-using-scipy/
+
+
+Analysis of Variance (ANOVA)
+
+ANOVA is used to compare the means of three or more samples.
+
+While you could do multiple T-tests, as you increase the numbers of T-tests you do, you are more likely to encounter a Type I error. If you have a p value of 0.05 for each T-test, once you have run three T-tests, your p is effectively 0.143. ANOVA controls for this error such that the Type I error rate remains at 5%.
+
+An ANOVA will provide an F-statistic which can, along with degrees of freedom, be used to calculate a p value.
+
+ANOVAs assume independence of observations, homogeneity of variances and normally distributed observations within groups.
+
+This is implemented in scipy by as f_oneway().
+Example
+
+We will use R’s Plant Growth Data Set for our ANOVA.
+
+The null hypothesis is that there is no difference between the means of the weights of dried plants under control and 2 different treatment conditions.
+In [4]:
+
+ctrl = [4.17, 5.58, 5.18, 6.11, 4.5, 4.61, 5.17, 4.53, 5.33, 5.14]
+trt1 = [4.81, 4.17, 4.41, 3.59, 5.87, 3.83, 6.03, 4.89, 4.32, 4.69]
+trt2 = [6.31, 5.12, 5.54, 5.5, 5.37, 5.29, 4.92, 6.15, 5.8, 5.26]
+
+stats.f_oneway(ctrl, trt1, trt2)
+
+Out[4]:
+
+F_onewayResult(statistic=4.846087862380136, pvalue=0.015909958325622899)
+
+We report this using the degrees of freedom (between), which is k-1, and the degrees of freedom within, which is N-k.
+
+So we report the result of our ANOVA as (F(2, 27), p=0.016).
+
+As p < 0.05, we can reject the null hypothesis that there is no difference between the means of the weights of dried plants under control and each of the 2 different treatment conditions.
