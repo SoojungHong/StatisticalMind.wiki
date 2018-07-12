@@ -1,0 +1,1 @@
+https://www.scipy-lectures.org/packages/statistics/index.html#post-hoc-hypothesis-testing-analysis-of-variance-anova
