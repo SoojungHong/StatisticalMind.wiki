@@ -63,4 +63,8 @@ Some statistical tools do not require normally distributed data. To help practit
 ![](https://www.isixsigma.com/wp-content/uploads/images/stories/migrated/graphics/961f.gif)
 
 
-Reference : https://www.isixsigma.com/tools-templates/normality/dealing-non-normal-data-strategies-and-tools/
+Reference : 
+
+https://www.isixsigma.com/tools-templates/normality/dealing-non-normal-data-strategies-and-tools/
+
+http://www.statisticshowto.com/probability-and-statistics/non-normal-distributions/
