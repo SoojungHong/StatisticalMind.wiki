@@ -1,7 +1,7 @@
 
 What is Softmax Function?
 
-http://dataaspirant.com/2017/03/07/difference-be![](https://i0.wp.com/dataaspirant.com/wp-content/uploads/2017/03/Softmax-Function-compressor.jpg?w=500)tween-softmax-function-and-sigmoid-function/
+![](http://dataaspirant.com/2017/03/07/difference-be![](https://i0.wp.com/dataaspirant.com/wp-content/uploads/2017/03/Softmax-Function-compressor.jpg?w=500)tween-softmax-function-and-sigmoid-function/)
  
 
 Softmax Function
